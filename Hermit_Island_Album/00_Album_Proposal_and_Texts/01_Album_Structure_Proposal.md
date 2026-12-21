@@ -1,7 +1,7 @@
 # Hermit Island (Original Motion Picture Soundtrack)
 ## Album Structure, Graphic Direction & Physical Edition Proposal
 
-**Artist / Composer:** André Aires  
+**Artist / Composer:** André Aires Augusto  
 **Film:** *Hermit Island* — Written & Directed by Gábor Máriai (MOME Anim, © 2022)  
 **Catalog Number:** HI-001  
 **Total Runtime:** 11:46 (9 Tracks)  
@@ -17,7 +17,7 @@ Sequencing these nine cues as a continuous mini-album / EP preserves the exact d
 1. **Arrival & Solitude** (*Is It Safe? (Main Title)*, *Crossing the Ridge*) — Establishing the cold mountain peaks, pale teal sky, and solitary figure.
 2. **Encounter & Mystery** (*I've Been Waiting for You*, *Lantern in the Cavern*, *Hermits Only*) — Descending into the island's strange rituals and subterranean stillness.
 3. **Confrontation & Scale** (*Give It Back!*, *The Mossy Throne*) — Kinetic tension followed by monumental quietude.
-4. **Return & Resolution** (*Let's Go Home, Oeili*, *It's a Bit Broken (Finale & End Credits)*) — Intimate acoustic reflection closing by the sea.
+4. **Return & Resolution** (*Let's Go Home, Oeili*, *It's a Bit Broken (Finale & End Credits) — Composed by Thegoldenaura*) — Intimate acoustic reflection closing by the sea.
 
 ---
 

@@ -1,7 +1,7 @@
 HERMIT ISLAND (ORIGINAL MOTION PICTURE SOUNDTRACK) — MASTERING REPORT
 =====================================================================
-Composer: André Aires
-Performed by: André Aires, Ana Farinha, João Santos
+Composer: André Aires Augusto (Tracks 01–08); Thegoldenaura (Track 09 — *It's a Bit Broken*)
+Performed by: André Aires Augusto, Ana Farinha, João Santos
 Source Master: Hermit Island.wav (32-bit float PCM, 44.1 kHz, Stereo, 12:08)
 Delivery Format: 24-bit / 44.1 kHz Stereo PCM WAV + 320 kbps CBR MP3
 Mastering Philosophy: Dynamic Film-Score Cohesive Album Master
@@ -21,6 +21,6 @@ Trk  Title                                      Cut Window        Dur     Pre LU
 06   Give It Back!                              05:05.6-06:56.8   1:51      -21.6     -3.3      -14.9     -1.0   20.0
 07   The Mossy Throne                           06:59.5-07:59.8   1:00      -28.7    -12.3      -14.5     -1.0   24.4
 08   Let's Go Home, Oeili                       08:04.2-09:17.8   1:14      -33.4    -14.7      -15.9     -1.0   14.2
-09   It's a Bit Broken (Finale & End Credits)   09:21.8-12:06.6   2:45      -26.0    -10.0      -14.6     -1.0    9.3
+09   It's a Bit Broken (Finale & End Credits) — Composed by Thegoldenaura   09:21.8-12:06.6   2:45      -26.0    -10.0      -14.6     -1.0    9.3
 ----------------------------------------------------------------------------------------------------------------------
 Total Album Runtime: 11:46 (706.0 s) across 9 tracks.

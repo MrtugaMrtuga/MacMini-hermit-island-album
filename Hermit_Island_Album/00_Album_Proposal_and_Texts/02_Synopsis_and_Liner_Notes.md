@@ -6,7 +6,7 @@
 
 ## About the Score
 
-Composed by **André Aires** and performed alongside **Ana Farinha** and **João Santos**, the original motion picture soundtrack of *Hermit Island* translates the film's surreal, solitary atmosphere into nine concise musical movements.
+Composed by **André Aires Augusto** and performed alongside **Ana Farinha** and **João Santos**, the original motion picture soundtrack of *Hermit Island* translates the film's surreal, solitary atmosphere into nine concise musical movements.
 
 Rather than overwhelming the screen, the score breathes with the island's shifting landscapes: austere opening textures give way to quiet nocturnal chamber passages, bursts of rhythmic urgency during the chase, and an unhurried, luminous closing theme as the final credits roll over the sea.
 

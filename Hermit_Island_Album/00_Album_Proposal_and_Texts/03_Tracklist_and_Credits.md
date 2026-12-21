@@ -1,7 +1,7 @@
 # Tracklist & Credits
 
 ## Hermit Island (Original Motion Picture Soundtrack)
-**Music by André Aires** · Catalog: `HI-001` · Total Runtime: `11:46`
+**Music by André Aires Augusto** · Catalog: `HI-001` · Total Runtime: `11:46`
 
 | # | Track Title | Duration | Pre-Master LUFS | Mastered LUFS | True Peak |
 |---|-------------|----------|-----------------|---------------|-----------|
@@ -13,14 +13,14 @@
 | 06 | Give It Back! | 1:51 | -21.6 LUFS | -14.9 LUFS | -1.0 dBTP |
 | 07 | The Mossy Throne | 1:00 | -28.7 LUFS | -14.5 LUFS | -1.0 dBTP |
 | 08 | Let's Go Home, Oeili | 1:14 | -33.4 LUFS | -15.9 LUFS | -1.0 dBTP |
-| 09 | It's a Bit Broken (Finale & End Credits) | 2:45 | -26.0 LUFS | -14.6 LUFS | -1.0 dBTP |
+| 09 | It's a Bit Broken (Finale & End Credits) — *Composed by Thegoldenaura* | 2:45 | -26.0 LUFS | -14.6 LUFS | -1.0 dBTP |
 
 ---
 
 ## Music Credits
 
-- **Music Composed by:** André Aires
-- **Music Performed by:** André Aires, Ana Farinha, João Santos
+- **Music Composed by:** André Aires Augusto (Tracks 01–08); Thegoldenaura (Track 09 — *It's a Bit Broken*)
+- **Music Performed by:** André Aires Augusto, Ana Farinha, João Santos
 - **Album Mastering:** 24-bit / 44.1 kHz Stereo Album Master (EBU R128 Cohesive Film-Score Chain)
 
 ## Original Short Film Credits
@@ -36,4 +36,4 @@
 - **Editor:** Judit Czakó
 - **Sound Design & Recording:** Péter Benjámin Lukács
 - **Voice Cast:** Lorena Santana Somogyi (Cassi), Alexander Gratzer (Hermit), David Crisp (Dad)
-- **Copyright:** © 2022 MOME Anim / André Aires. All rights reserved.
+- **Copyright:** © 2022 MOME Anim / André Aires Augusto. All rights reserved.
