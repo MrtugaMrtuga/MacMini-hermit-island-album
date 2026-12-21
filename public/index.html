@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hermit Island — Original Motion Picture Soundtrack · André Aires (HI-001)</title>
+  <meta name="description" content="Original Motion Picture Soundtrack by André Aires for Gábor Máriai's animated short film Hermit Island. Complete album edition, mastered audio, minimalist sleeve design, and physical CD mockups." />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" href="/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=IBM+Plex+Mono:wght@400;500&family=Pirata+One&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --paper: #F3F1EB;
+      --paper-2: #EAE6DC;
+      --ink: #151B1E;
+      --muted: #55646A;
+      --teal: #589094;
+      --teal-dark: #427074;
+      --pink: #E9B9CA;
+      --rule: rgba(21,27,30,0.14);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+    header.topbar {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(243,241,235,0.92); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--rule);
+    }
+    .topbar-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 62px; gap: 20px;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink);
+    }
+    .moon-dot {
+      width: 22px; height: 22px; border-radius: 50%;
+      background: radial-gradient(circle at 40% 35%, #CBE6E6, #6AA2A6);
+      position: relative; flex-shrink: 0;
+    }
+    .moon-dot::after {
+      content: ''; position: absolute; right: -4px; top: 1px;
+      width: 6px; height: 6px; border-radius: 50%; background: var(--pink);
+    }
+    .brand-title { font-family: 'Pirata One', serif; font-size: 24px; letter-spacing: 0.02em; }
+    nav { display: flex; gap: 22px; flex-wrap: wrap; }
+    nav a {
+      font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--muted); text-decoration: none;
+    }
+    nav a:hover { color: var(--ink); }
+
+    .hero {
+      padding: 64px 0 56px;
+      border-bottom: 1px solid var(--ink);
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 52px; align-items: center;
+    }
+    @media (max-width: 860px) { .hero-grid { grid-template-columns: 1fr; gap: 32px; } }
+    .kicker {
+      font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.18em;
+      text-transform: uppercase; color: var(--teal-dark); margin-bottom: 14px;
+    }
+    h1 {
+      font-family: 'Pirata One', serif; font-size: clamp(54px, 7vw, 88px);
+      line-height: 0.94; font-weight: 400; color: var(--ink); margin-bottom: 18px;
+    }
+    .hero-lead { font-size: 18px; color: #2B363A; max-width: 540px; margin-bottom: 26px; }
+    .meta-pills {
+      display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 30px;
+      font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--muted);
+    }
+    .meta-pills span {
+      border: 1px solid var(--rule); padding: 6px 12px; background: rgba(255,255,255,0.45);
+    }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 13px 22px; font-family: 'IBM Plex Mono', monospace;
+      font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase;
+      text-decoration: none; cursor: pointer; border: 1px solid var(--ink);
+      transition: all 0.16s ease;
+    }
+    .btn-primary { background: var(--ink); color: var(--paper); }
+    .btn-primary:hover { background: var(--teal-dark); border-color: var(--teal-dark); }
+    .btn-secondary { background: transparent; color: var(--ink); }
+    .btn-secondary:hover { background: var(--paper-2); }
+    .hero-visual {
+      cursor: zoom-in; border: 1px solid var(--rule); background: var(--paper-2);
+      box-shadow: 0 22px 48px rgba(21,27,30,0.10); overflow: hidden;
+    }
+    .hero-visual img { width: 100%; display: block; }
+
+    section { padding: 64px 0; border-bottom: 1px solid var(--rule); }
+    .sec-head {
+      display: flex; justify-content: space-between; align-items: flex-end; gap: 20px;
+      margin-bottom: 30px; flex-wrap: wrap;
+    }
+    .sec-head h2 {
+      font-family: 'Pirata One', serif; font-size: 42px; font-weight: 400; line-height: 1;
+    }
+    .sec-sub {
+      font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--muted);
+    }
+
+    /* Audio Player */
+    .mode-switch {
+      display: inline-flex; border: 1px solid var(--ink); overflow: hidden;
+    }
+    .mode-btn {
+      padding: 9px 16px; border: 0; background: transparent; color: var(--ink);
+      font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.1em;
+      text-transform: uppercase; cursor: pointer;
+    }
+    .mode-btn.active { background: var(--teal); color: #F7F6F2; }
+    .player-bar {
+      background: #182024; color: var(--paper); padding: 20px 24px; margin-bottom: 16px;
+      display: grid; grid-template-columns: auto 1fr auto; gap: 18px; align-items: center;
+    }
+    @media (max-width: 640px) { .player-bar { grid-template-columns: 1fr; } }
+    .p-controls { display: flex; gap: 8px; }
+    .p-btn {
+      width: 40px; height: 40px; border: 1px solid rgba(243,241,235,0.28);
+      background: transparent; color: var(--paper); cursor: pointer;
+      font-family: 'IBM Plex Mono', monospace; font-size: 14px;
+    }
+    .p-btn:hover { background: var(--teal); border-color: var(--teal); }
+    .p-title { font-size: 16px; font-weight: 500; margin-bottom: 6px; }
+    .p-sub { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #9CB4BA; letter-spacing: 0.1em; }
+    .p-seek {
+      width: 100%; accent-color: var(--teal); margin-top: 8px; cursor: pointer;
+    }
+    .track-table { width: 100%; border-collapse: collapse; }
+    .track-row {
+      display: grid; grid-template-columns: 44px 42px 1fr 140px 64px 110px;
+      align-items: center; gap: 12px; padding: 14px 12px;
+      border-bottom: 1px solid var(--rule); cursor: pointer; transition: background 0.12s;
+    }
+    @media (max-width: 780px) {
+      .track-row { grid-template-columns: 36px 32px 1fr 54px; }
+      .t-lufs, .t-dl { display: none; }
+    }
+    .track-row:hover { background: rgba(88,144,148,0.08); }
+    .track-row.playing { background: rgba(88,144,148,0.16); }
+    .t-play {
+      width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--ink);
+      background: transparent; color: var(--ink); cursor: pointer; font-size: 12px;
+    }
+    .track-row.playing .t-play { background: var(--teal); border-color: var(--teal); color: #fff; }
+    .t-num, .t-dur, .t-lufs {
+      font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--muted);
+    }
+    .t-title { font-size: 16px; font-weight: 500; }
+    .t-dl { display: flex; gap: 8px; justify-content: flex-end; }
+    .t-dl a {
+      font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--teal-dark);
+      text-decoration: none; border: 1px solid var(--rule); padding: 3px 7px;
+    }
+    .t-dl a:hover { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+    /* Galleries */
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    @media (max-width: 900px) { .grid-3, .grid-4 { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 600px) { .grid-3, .grid-2, .grid-4 { grid-template-columns: 1fr; } }
+
+    .card {
+      background: #FAF9F5; border: 1px solid var(--rule); overflow: hidden;
+      display: flex; flex-direction: column;
+    }
+    .card img {
+      width: 100%; display: block; cursor: zoom-in; object-fit: cover;
+      background: var(--paper-2);
+    }
+    .card.sq img { aspect-ratio: 1 / 1; object-fit: contain; padding: 12px; background: #EBE8DF; }
+    .card.wide img { aspect-ratio: 16 / 9; }
+    .card-body {
+      padding: 14px 16px; display: flex; justify-content: space-between; align-items: center; gap: 10px;
+      border-top: 1px solid var(--rule);
+    }
+    .card-title { font-size: 14px; font-weight: 500; }
+    .card-meta { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--muted); }
+    .card-dl {
+      font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--teal-dark);
+      text-decoration: none; text-transform: uppercase; letter-spacing: 0.08em;
+    }
+
+    /* Editorial Texts */
+    .docs-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; }
+    @media (max-width: 860px) { .docs-grid { grid-template-columns: 1fr; } }
+    .doc-box {
+      background: #FAF9F5; border: 1px solid var(--rule); padding: 28px 30px;
+    }
+    .doc-box h3 {
+      font-family: 'Pirata One', serif; font-size: 30px; font-weight: 400;
+      margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--rule);
+    }
+    .doc-box p { font-size: 15px; color: #2B363A; margin-bottom: 14px; }
+    .doc-box ul { padding-left: 18px; font-size: 15px; color: #2B363A; }
+    .doc-box li { margin-bottom: 8px; }
+    pre.report {
+      background: #182024; color: #DFE6E8; padding: 20px; overflow-x: auto;
+      font-family: 'IBM Plex Mono', monospace; font-size: 12px; line-height: 1.65;
+      border: 1px solid var(--rule);
+    }
+
+    footer {
+      padding: 40px 0 60px; font-family: 'IBM Plex Mono', monospace; font-size: 12px;
+      color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed; inset: 0; z-index: 100; background: rgba(15,20,22,0.92);
+      display: none; align-items: center; justify-content: center; padding: 28px;
+      cursor: zoom-out;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-width: 94vw; max-height: 90vh; object-fit: contain; box-shadow: 0 24px 80px rgba(0,0,0,0.6); }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#">
+        <span class="moon-dot"></span>
+        <span class="brand-title">Hermit Island</span>
+      </a>
+      <nav>
+        <a href="#audio">Audio</a>
+        <a href="#mockups">CD Mockups</a>
+        <a href="#artwork">Sleeve Art</a>
+        <a href="#notes">Liner Notes</a>
+        <a href="#download">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <div class="kicker">HI-001 · Original Motion Picture Soundtrack</div>
+          <h1>Hermit Island</h1>
+          <p class="hero-lead">
+            Original score composed by <strong>André Aires</strong> and performed by André Aires, Ana Farinha, and João Santos for Gábor Máriai’s award-winning surreal animated short film (MOME Anim, © 2022).
+          </p>
+          <div class="meta-pills">
+            <span>9 TRACKS · 11:46</span>
+            <span>24-BIT / 44.1 KHZ MASTER</span>
+            <span>NEW SIMPLICITY EDITION</span>
+            <span>100% ORIGINAL STILLS</span>
+          </div>
+          <div class="cta-row" id="download">
+            <a class="btn btn-primary" href="/download/Hermit_Island_Album.zip">Download Full Album (.zip · 402 MB)</a>
+            <a class="btn btn-secondary" href="/download/Hermit_Island_Light.zip">MP3 + Artwork Pack (.zip)</a>
+          </div>
+        </div>
+        <div class="hero-visual" onclick="openLightbox('/album/05_Physical_CD_Mockups/Mockup_01_CD_Case_Front_On_Table.jpg')">
+          <img src="/album/05_Physical_CD_Mockups/Mockup_01_CD_Case_Front_On_Table.jpg" alt="Hermit Island Physical CD Digipak on Oak Table" />
+        </div>
+      </div>
+    </section>
+
+    <section id="audio">
+      <div class="sec-head">
+        <div>
+          <div class="sec-sub">Interactive A/B Comparison · Cut vs. Mastered</div>
+          <h2>Tracklist &amp; Audio</h2>
+        </div>
+        <div class="mode-switch">
+          <button class="mode-btn active" id="btnMastered" onclick="setMode('mastered')">Mastered (-14 to -16 LUFS)</button>
+          <button class="mode-btn" id="btnCut" onclick="setMode('cut')">Original Cut</button>
+        </div>
+      </div>
+
+      <div class="player-bar">
+        <div class="p-controls">
+          <button class="p-btn" onclick="prevTrack()" title="Previous">◀</button>
+          <button class="p-btn" id="playPauseBtn" onclick="togglePlay()" title="Play/Pause">▶</button>
+          <button class="p-btn" onclick="nextTrack()" title="Next">▶▶</button>
+        </div>
+        <div>
+          <div class="p-title" id="nowTitle">01 · Is It Safe? (Main Title)</div>
+          <div class="p-sub" id="nowMeta">MASTERED · -14.7 LUFS · -1.0 dBTP · 0:00 / 1:13</div>
+          <input type="range" class="p-seek" id="seekBar" min="0" max="100" value="0" step="0.1" />
+        </div>
+        <div class="p-sub" id="modeBadge">24-BIT ALBUM MASTER</div>
+      </div>
+
+      <div id="trackList"></div>
+    </section>
+
+    <section id="mockups">
+      <div class="sec-head">
+        <div>
+          <div class="sec-sub">Photorealistic Tabletop Edition · 4-Panel Matte Digipak</div>
+          <h2>Physical CD Mockups</h2>
+        </div>
+        <div class="sec-sub">Click any image to inspect full-screen</div>
+      </div>
+      <div class="grid-3">
+        <div class="card wide">
+          <img src="/album/05_Physical_CD_Mockups/Mockup_01_CD_Case_Front_On_Table.jpg" alt="Closed CD Digipak on Oak Table" onclick="openLightbox(this.src)" />
+          <div class="card-body">
+            <div><div class="card-title">01 · Closed Digipak on Oak Table</div><div class="card-meta">Front Cover · Matte Uncoated Stock</div></div>
+            <a class="card-dl" href="/album/05_Physical_CD_Mockups/Mockup_01_CD_Case_Front_On_Table.jpg?dl=1">Save</a>
+          </div>
+        </div>
+        <div class="card wide">
+          <img src="/album/05_Physical_CD_Mockups/Mockup_02_Open_Digipak_And_Disc_On_Table.jpg" alt="Open Digipak, Printed Teal CD Disc & Booklet" onclick="openLightbox(this.src)" />
+          <div class="card-body">
+            <div><div class="card-title">02 · Open Digipak, Disc &amp; Booklet</div><div class="card-meta">Teal Silkscreen CD · Liner Notes Spread</div></div>
+            <a class="card-dl" href="/album/05_Physical_CD_Mockups/Mockup_02_Open_Digipak_And_Disc_On_Table.jpg?dl=1">Save</a>
+          </div>
+        </div>
+        <div class="card wide">
+          <img src="/album/05_Physical_CD_Mockups/Mockup_03_Front_And_Back_Flatlay.jpg" alt="Front & Back Cover + Disc Editorial Flatlay" onclick="openLightbox(this.src)" />
+          <div class="card-body">
+            <div><div class="card-title">03 · Front, Back &amp; Disc Flatlay</div><div class="card-meta">Complete Tracklist &amp; Spine Pairing</div></div>
+            <a class="card-dl" href="/album/05_Physical_CD_Mockups/Mockup_03_Front_And_Back_Flatlay.jpg?dl=1">Save</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="artwork">
+      <div class="sec-head">
+        <div>
+          <div class="sec-sub">Print-Ready Graphic System · Inspired by The Vinyl Factory “New Simplicity” &amp; Film Title Font</div>
+          <h2>Album Sleeve Artwork</h2>
+        </div>
+      </div>
+      <div class="grid-3">
+        <div class="card sq">
+          <img src="/album/04_Album_Artwork/01_Front_Cover_3000x3000.png" alt="Front Cover 3000x3000" onclick="openLightbox(this.src)" />
+          <div class="card-body">
+            <div><div class="card-title">Front Cover</div><div class="card-meta">3000 × 3000 px · Print &amp; Streaming</div></div>
+            <a class="card-dl" href="/album/04_Album_Artwork/01_Front_Cover_3000x3000.png?dl=1">PNG</a>
+          </div>
+        </div>
+        <div class="card sq">
+          <img src="/album/04_Album_Artwork/02_Back_Cover_3000x3000.png" alt="Back Cover 3000x3000" onclick="openLightbox(this.src)" />
+          <div class="card-body">
+            <div><div class="card-title">Back Cover</div><div class="card-meta">3000 × 3000 px · Tracklist &amp; Credits</div></div>
+            <a class="card-dl" href="/album/04_Album_Artwork/02_Back_Cover_3000x3000.png?dl=1">PNG</a>
+          </div>
+        </div>
+        <div class="card sq">
+          <img src="/album/04_Album_Artwork/03_CD_Disc_Label_2400x2400.png" alt="CD Disc Label 2400x2400" onclick="openLightbox(this.src)" />
+          <div class="card-body">
+            <div><div class="card-title">CD Disc Label</div><div class="card-meta">2400 × 2400 px · Matte Teal Print</div></div>
+            <a class="card-dl" href="/album/04_Album_Artwork/03_CD_Disc_Label_2400x2400.png?dl=1">PNG</a>
+          </div>
+        </div>
+      </div>
+      <div class="grid-3" style="margin-top:22px;">
+        <div class="card wide">
+          <img src="/album/04_Album_Artwork/04_Booklet_Spread_01_Synopsis.png" alt="Booklet Spread 01 Synopsis" onclick="openLightbox(this.src)" />
+          <div class="card-body">
+            <div><div class="card-title">Booklet Spread 01 · Synopsis</div><div class="card-meta">3600 × 1800 px · Still + Liner Notes</div></div>
+            <a class="card-dl" href="/album/04_Album_Artwork/04_Booklet_Spread_01_Synopsis.png?dl=1">PNG</a>
+          </div>
+        </div>
+        <div class="card wide">
+          <img src="/album/04_Album_Artwork/05_Booklet_Spread_02_Credits.png" alt="Booklet Spread 02 Credits" onclick="openLightbox(this.src)" />
+          <div class="card-body">
+            <div><div class="card-title">Booklet Spread 02 · Credits</div><div class="card-meta">3600 × 1800 px · Full Film &amp; Music Credits</div></div>
+            <a class="card-dl" href="/album/04_Album_Artwork/05_Booklet_Spread_02_Credits.png?dl=1">PNG</a>
+          </div>
+        </div>
+        <div class="card wide">
+          <img src="/album/04_Album_Artwork/06_CD_JewelCase_Inlay_Spine.png" alt="Jewel Case Tray Inlay & Spines" onclick="openLightbox(this.src)" />
+          <div class="card-body">
+            <div><div class="card-title">Jewel Case Inlay &amp; Spines</div><div class="card-meta">3560 × 2800 px · Back Tray + Left/Right</div></div>
+            <a class="card-dl" href="/album/04_Album_Artwork/06_CD_JewelCase_Inlay_Spine.png?dl=1">PNG</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="notes">
+      <div class="sec-head">
+        <div>
+          <div class="sec-sub">Release Proposal, Synopsis, Credits &amp; Technical Mastering Log</div>
+          <h2>Album Texts &amp; Structure</h2>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-secondary" href="/album/00_Album_Proposal_and_Texts/01_Album_Structure_Proposal.md?dl=1">Proposal .md</a>
+          <a class="btn btn-secondary" href="/album/00_Album_Proposal_and_Texts/04_Digital_Release_Metadata.md?dl=1">Streaming Metadata .md</a>
+        </div>
+      </div>
+
+      <div class="docs-grid">
+        <div class="doc-box">
+          <h3>Synopsis &amp; Score</h3>
+          <p><em>Hermit Island</em> is an award-winning surreal animated short film written and directed by Gábor Máriai at MOME Anim (Moholy-Nagy University of Art and Design Budapest). Set across mist-shrouded peaks, moonlit clearings, subterranean caverns, and forgotten stone ruins, the story follows a young traveler who arrives on a mysterious island inhabited by reclusive hermits—navigating strange rituals, a sudden chase, and an unexpected bond before finding the way home.</p>
+          <p>Composed by <strong>André Aires</strong> and performed alongside <strong>Ana Farinha</strong> and <strong>João Santos</strong>, the nine-track album translates the film’s solitary, surreal atmosphere into a cohesive 11:46 listening arc—moving from austere mountain openings and nocturnal chamber stillness to kinetic urgency and a quiet coastal finale.</p>
+        </div>
+        <div class="doc-box">
+          <h3>Credits &amp; Physical Spec</h3>
+          <ul>
+            <li><strong>Music Composed by:</strong> André Aires</li>
+            <li><strong>Music Performed by:</strong> André Aires, Ana Farinha, João Santos</li>
+            <li><strong>Film Written &amp; Directed by:</strong> Gábor Máriai</li>
+            <li><strong>Producer &amp; Studio:</strong> József Fülöp · MOME Anim (Supported by NFI Hungary, © 2022)</li>
+            <li><strong>Sound Design &amp; Recording:</strong> Péter Benjámin Lukács · <strong>Editor:</strong> Judit Czakó</li>
+            <li><strong>Voice Cast:</strong> Lorena Santana Somogyi (Cassi), Alexander Gratzer (Hermit), David Crisp (Dad)</li>
+            <li><strong>Recommended Print:</strong> 4-Panel 300 gsm uncoated matte off-white Digipak + 8-page saddle-stitched booklet + single-spot matte teal CD silkscreen.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="margin-top:28px;">
+        <div class="sec-sub" style="margin-bottom:10px;">Mastering Technical Report (EBU R128 2-Pass · 24-bit / 44.1 kHz)</div>
+        <pre class="report" id="masteringReport">Loading mastering report…</pre>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head">
+        <div>
+          <div class="sec-sub">Untouched 2048 × 1024 Production Frames</div>
+          <h2>Original Film Stills</h2>
+        </div>
+      </div>
+      <div class="grid-4" id="stillsGrid"></div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <div>HERMIT ISLAND (ORIGINAL MOTION PICTURE SOUNDTRACK) · HI-001 · ANDRÉ AIRES</div>
+    <div>© 2022 MOME ANIM / ANDRÉ AIRES · ALL GRAPHIC &amp; AUDIO ELEMENTS FROM ORIGINAL MASTERS</div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <img id="lightboxImg" src="" alt="Full resolution preview" />
+  </div>
+
+  <audio id="audioEl" preload="metadata"></audio>
+
+  <script>
+    const TRACKS = [
+      { num: "01", slug: "Is It Safe (Main Title)", title: "Is It Safe? (Main Title)", dur: "1:13", pre: "-20.5", post: "-14.7", tp: "-1.0" },
+      { num: "02", slug: "Crossing the Ridge", title: "Crossing the Ridge", dur: "0:22", pre: "-15.8", post: "-14.0", tp: "-1.0" },
+      { num: "03", slug: "Ive Been Waiting for You", title: "I've Been Waiting for You", dur: "1:40", pre: "-25.7", post: "-14.6", tp: "-1.0" },
+      { num: "04", slug: "Lantern in the Cavern", title: "Lantern in the Cavern", dur: "0:53", pre: "-35.2", post: "-16.0", tp: "-2.1" },
+      { num: "05", slug: "Hermits Only", title: "Hermits Only", dur: "0:48", pre: "-20.3", post: "-14.8", tp: "-1.0" },
+      { num: "06", slug: "Give It Back", title: "Give It Back!", dur: "1:51", pre: "-21.6", post: "-14.9", tp: "-1.0" },
+      { num: "07", slug: "The Mossy Throne", title: "The Mossy Throne", dur: "1:00", pre: "-28.7", post: "-14.5", tp: "-1.0" },
+      { num: "08", slug: "Lets Go Home Oeili", title: "Let's Go Home, Oeili", dur: "1:14", pre: "-33.4", post: "-15.9", tp: "-1.0" },
+      { num: "09", slug: "Its a Bit Broken (Finale and End Credits)", title: "It's a Bit Broken (Finale & End Credits)", dur: "2:45", pre: "-26.0", post: "-14.6", tp: "-1.0" },
+    ];
+    const STILLS = [
+      "0_Copy_of_snapshot00006.png","1_Copy_of_snapshot00015.png","2_Copy_of_snapshot00014.png","3_Copy_of_snapshot00012.png",
+      "4_Copy_of_snapshot00011.png","5_Copy_of_snapshot00009.png","6_Copy_of_snapshot00008.png","7_Copy_of_snapshot00007.png"
+    ];
+
+    let mode = "mastered";
+    let currentIdx = 0;
+    const audio = document.getElementById("audioEl");
+    const seekBar = document.getElementById("seekBar");
+    const playPauseBtn = document.getElementById("playPauseBtn");
+
+    function trackUrl(idx, format = "MP3") {
+      const t = TRACKS[idx];
+      const folder = mode === "mastered" ? "03_Audio_Mastered" : "02_Audio_Cut";
+      const ext = format.toLowerCase();
+      return `/album/${folder}/${format}/${encodeURIComponent(t.num + " - " + t.slug + "." + ext)}`;
+    }
+    function fmtTime(s) {
+      if (!isFinite(s)) return "0:00";
+      const m = Math.floor(s / 60), r = Math.floor(s % 60);
+      return m + ":" + String(r).padStart(2, "0");
+    }
+
+    function renderTracks() {
+      const el = document.getElementById("trackList");
+      el.innerHTML = TRACKS.map((t, i) => {
+        const active = i === currentIdx;
+        const lufs = mode === "mastered" ? `${t.post} LUFS (${t.tp} dBTP)` : `Raw ${t.pre} LUFS`;
+        const wavHref = trackUrl(i, "WAV") + "?dl=1";
+        const mp3Href = trackUrl(i, "MP3") + "?dl=1";
+        return `
+          <div class="track-row ${active ? 'playing' : ''}" onclick="selectTrack(${i}, true)">
+            <button class="t-play" onclick="event.stopPropagation(); selectTrack(${i}, true)">${active && !audio.paused ? '❚❚' : '▶'}</button>
+            <div class="t-num">${t.num}</div>
+            <div class="t-title">${t.title}</div>
+            <div class="t-lufs">${lufs}</div>
+            <div class="t-dur">${t.dur}</div>
+            <div class="t-dl" onclick="event.stopPropagation()">
+              <a href="${wavHref}">WAV</a>
+              <a href="${mp3Href}">MP3</a>
+            </div>
+          </div>`;
+      }).join("");
+      updateHeader();
+    }
+
+    function updateHeader() {
+      const t = TRACKS[currentIdx];
+      document.getElementById("nowTitle").textContent = `${t.num} · ${t.title}`;
+      const lbl = mode === "mastered" ? `MASTERED · ${t.post} LUFS · ${t.tp} dBTP` : `ORIGINAL CUT · ${t.pre} LUFS`;
+      document.getElementById("nowMeta").textContent = `${lbl} · ${fmtTime(audio.currentTime)} / ${t.dur}`;
+      document.getElementById("modeBadge").textContent = mode === "mastered" ? "24-BIT ALBUM MASTER" : "RAW UNMASTERED CUT";
+      playPauseBtn.textContent = audio.paused ? "▶" : "❚❚";
+    }
+
+    function selectTrack(idx, autoplay) {
+      const same = idx === currentIdx && audio.src.includes(mode === "mastered" ? "03_Audio_Mastered" : "02_Audio_Cut");
+      if (same && autoplay) {
+        if (audio.paused) audio.play(); else audio.pause();
+        renderTracks();
+        return;
+      }
+      currentIdx = idx;
+      audio.src = trackUrl(idx, "MP3");
+      if (autoplay) audio.play().catch(() => {});
+      renderTracks();
+    }
+
+    function togglePlay() {
+      if (!audio.src) { selectTrack(currentIdx, true); return; }
+      if (audio.paused) audio.play(); else audio.pause();
+      renderTracks();
+    }
+    function prevTrack() { selectTrack((currentIdx + TRACKS.length - 1) % TRACKS.length, true); }
+    function nextTrack() { selectTrack((currentIdx + 1) % TRACKS.length, true); }
+
+    function setMode(m) {
+      if (m === mode) return;
+      const wasPlaying = !audio.paused;
+      const pos = audio.currentTime || 0;
+      mode = m;
+      document.getElementById("btnMastered").classList.toggle("active", m === "mastered");
+      document.getElementById("btnCut").classList.toggle("active", m === "cut");
+      audio.src = trackUrl(currentIdx, "MP3");
+      audio.addEventListener("loadedmetadata", () => {
+        audio.currentTime = Math.min(pos, audio.duration || pos);
+        if (wasPlaying) audio.play().catch(() => {});
+      }, { once: true });
+      renderTracks();
+    }
+
+    audio.addEventListener("timeupdate", () => {
+      if (audio.duration) seekBar.value = (audio.currentTime / audio.duration) * 100;
+      updateHeader();
+    });
+    audio.addEventListener("ended", () => nextTrack());
+    audio.addEventListener("play", renderTracks);
+    audio.addEventListener("pause", renderTracks);
+    seekBar.addEventListener("input", () => {
+      if (audio.duration) audio.currentTime = (seekBar.value / 100) * audio.duration;
+    });
+
+    function openLightbox(src) {
+      document.getElementById("lightboxImg").src = src;
+      document.getElementById("lightbox").classList.add("open");
+    }
+    function closeLightbox() { document.getElementById("lightbox").classList.remove("open"); }
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closeLightbox(); });
+
+    document.getElementById("stillsGrid").innerHTML = STILLS.map((f, i) => `
+      <div class="card wide">
+        <img src="/album/01_Original_Assets/Stills/${f}" alt="Original Still ${i+1}" onclick="openLightbox(this.src)" />
+        <div class="card-body">
+          <div class="card-meta">STILL 0${i+1} · 2048×1024</div>
+          <a class="card-dl" href="/album/01_Original_Assets/Stills/${f}?dl=1">PNG</a>
+        </div>
+      </div>
+    `).join("");
+
+    fetch("/album/03_Audio_Mastered/Mastering_Report.txt")
+      .then(r => r.text())
+      .then(t => { document.getElementById("masteringReport").textContent = t; })
+      .catch(() => { document.getElementById("masteringReport").textContent = "Report unavailable."; });
+
+    audio.src = trackUrl(0, "MP3");
+    renderTracks();
+  </script>
+</body>
+</html>
