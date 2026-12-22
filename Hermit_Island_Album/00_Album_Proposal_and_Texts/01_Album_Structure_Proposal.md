@@ -25,7 +25,7 @@ Sequencing these nine cues as a continuous mini-album / EP preserves the exact d
 
 Inspired by Stuart Tolley's *MIN: The New Simplicity in Graphic Design* (featured in *The Vinyl Factory*) and the minimalist record-sleeve language of **Erased Tapes**, **Rune Grammofon**, and **ECM Records**, the visual system follows three strict rules:
 
-1. **100% Original Film Imagery, Untouched:** Every illustration across the front cover, back cover, and booklet spreads comes exclusively from the 8 original 2048×1024 production stills provided. No AI-altered or fabricated artwork is introduced.
+1. **100% Original Film Imagery:** Every illustration across the front cover, back cover, and booklet spreads comes exclusively from the 8 original film stills provided. No AI-altered or fabricated artwork is introduced.
 2. **Typography Anchored in the Film Title Card:** The film's opening title card sets *Hermit Island* in a tall, condensed gothic-art-nouveau blackletter display face inside a glowing pale cyan moon. The album echoes this signature with a tall condensed gothic display serif (`Pirata One`) paired against a restrained Swiss grotesque (`DM Sans`) and monospace catalog metadata (`IBM Plex Mono`).
 3. **Restrained Palette & Generous Negative Space:** The off-white uncoated paper ground (`#F3F1EB`) lets the film's natural palette—island teal (`#589094`), pale lunar cyan (`#8FC3C5`), and pink moon accent (`#E9B9CA`)—breathe cleanly at every scale, from a physical CD sleeve on a table down to a tiny streaming thumbnail.
 
@@ -43,7 +43,7 @@ Inspired by Stuart Tolley's *MIN: The New Simplicity in Graphic Design* (feature
 ### 4. Organized Folder Structure
 
 - `00_Album_Proposal_and_Texts/` — Structure proposal, synopsis, liner notes, tracklist, credits, and digital release metadata.
-- `01_Original_Assets/Stills/` — 8 untouched original 2048×1024 PNG stills.
+- `01_Original_Assets/Stills/` — 8 original film PNG stills.
 - `02_Audio_Cut/` — `WAV/` (9 × 24-bit/44.1 kHz) and `MP3/` (9 × 320 kbps) cleanly cut tracks.
 - `03_Audio_Mastered/` — `WAV/` (9 × 24-bit/44.1 kHz), `MP3/` (9 × 320 kbps with embedded cover art), and `Mastering_Report.txt`.
 - `04_Album_Artwork/` — Print-ready Front Cover, Back Cover, CD Disc Label, 2 Booklet Spreads, and Jewel Case Tray Inlay + Spines.
