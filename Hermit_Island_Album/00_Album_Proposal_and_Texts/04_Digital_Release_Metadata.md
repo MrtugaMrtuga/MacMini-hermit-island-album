@@ -2,8 +2,8 @@
 
 - **Release Title:** Hermit Island (Original Motion Picture Soundtrack)
 - **Primary Artist:** André Aires Augusto
-- **Composers:** André Aires Augusto (Tracks 01–08); Thegoldenaura (Track 09 — *It's a Bit Broken (Finale & End Credits)*)
-- **Featured Performers:** André Aires Augusto, Ana Farinha, João Santos
+- **Composers:** André Aires Augusto (Tracks 01–08, 10); Thegoldenaura (Track 09, *It's a Bit Broken (Thegoldenaura)*)
+- **Featured Performers:** André Aires Augusto, Ana Farinha, Thegoldenaura
 - **Release Type:** EP / Mini-Album (Original Soundtrack)
 - **Catalog Number:** HI-001
 - **Original Film Year:** 2022
@@ -18,7 +18,7 @@
 
 Original motion picture soundtrack composed by André Aires Augusto for *Hermit Island*, the award-winning surreal animated short film written and directed by Gábor Máriai (MOME Anim).
 
-Performed by André Aires Augusto, Ana Farinha, and João Santos, the nine-track album follows the film's journey across mist-shrouded peaks, subterranean caverns, surreal hermit gatherings, and a quiet coastal finale. Sequenced and mastered from the original studio score master to preserve natural acoustic dynamics and spatial clarity.
+Performed by André Aires Augusto, Ana Farinha, and Thegoldenaura, the ten-track album follows the film's journey across mist-shrouded peaks, subterranean caverns, surreal hermit gatherings, and a quiet coastal finale. Sequenced and mastered from the original studio score master to preserve natural acoustic dynamics and spatial clarity.
 
 ## Recommended Tags
 
