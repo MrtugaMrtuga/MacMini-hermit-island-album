@@ -12,7 +12,7 @@
 - **Language:** Instrumental / English Metadata
 - **Explicit Content:** No (Clean)
 - **Cover Art File:** `04_Album_Artwork/01_Front_Cover_3000x3000.png` (3000×3000 px, sRGB)
-- **Master Audio Files:** `03_Audio_Mastered/WAV/` (24-bit / 44.1 kHz Stereo PCM WAV)
+- **Master Audio Files:** `03_Audio_Mastered/WAV/`
 
 ## Store / Bandcamp Album Description
 

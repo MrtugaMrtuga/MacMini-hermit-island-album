@@ -5,13 +5,13 @@
 **Film:** *Hermit Island*, Written & Directed by Gábor Máriai (MOME Anim, © 2022)  
 **Catalog Number:** HI-001  
 **Total Runtime:** 13:19 (10 Tracks)  
-**Edition:** Compact Disc (4-Panel Matte Digipak + 8-Page Booklet) & Lossless Digital Release (24-bit / 44.1 kHz)
+**Edition:** Compact Disc (4-Panel Matte Digipak + 8-Page Booklet) & Lossless Digital Release
 
 ---
 
 ### 1. Context & Musical Arc
 
-*Hermit Island* is an award-winning 17-minute surreal animated short film produced at MOME Anim (Moholy-Nagy University of Art and Design Budapest). While the full film runs 17:04 with dialogue and ambient sound design by Péter Benjámin Lukács, the standalone musical score spans **12:08** on the original 32-bit studio master (`Hermit Island.wav`) and resolves naturally into **9 distinct musical movements** totaling **13:19**.
+*Hermit Island* is an award-winning 17-minute surreal animated short film produced at MOME Anim (Moholy-Nagy University of Art and Design Budapest). While the full film runs 17:04 with dialogue and ambient sound design by Péter Benjámin Lukács, the standalone musical score spans **12:08** on the original studio master (`Hermit Island.wav`) and resolves naturally into **10 distinct musical movements** totaling **13:19**.
 
 Sequencing these nine cues as a continuous mini-album / EP preserves the exact dramatic arc of the film:
 1. **Arrival & Solitude** (*Is It Safe?*, *Crossing the Ridge*), Establishing the cold mountain peaks, pale teal sky, and solitary figure.
@@ -44,7 +44,7 @@ Inspired by Stuart Tolley's *MIN: The New Simplicity in Graphic Design* (feature
 
 - `00_Album_Proposal_and_Texts/`, Structure proposal, synopsis, liner notes, tracklist, credits, and digital release metadata.
 - `01_Original_Assets/Stills/`, 8 original film PNG stills.
-- `02_Audio_Cut/`, `WAV/` (9 × 24-bit/44.1 kHz) and `MP3/` (9 × 320 kbps) cleanly cut tracks.
-- `03_Audio_Mastered/`, `WAV/` (9 × 24-bit/44.1 kHz), `MP3/` (9 × 320 kbps with embedded cover art), and `Mastering_Report.txt`.
+- `02_Audio_Cut/`, `WAV/` (10 tracks) and `MP3/` (10 tracks) cleanly cut tracks.
+- `03_Audio_Mastered/`, `WAV/` (10 tracks), `MP3/` (10 tracks), and `Mastering_Report.txt`.
 - `04_Album_Artwork/`, Print-ready Front Cover, Back Cover, CD Disc Label, 2 Booklet Spreads, and Jewel Case Tray Inlay + Spines.
 - `05_Physical_CD_Mockups/`, 3 photorealistic tabletop mockups of the physical CD edition.

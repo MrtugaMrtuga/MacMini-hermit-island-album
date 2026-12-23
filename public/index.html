@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Hermit Island · Original Motion Picture Soundtrack · André Aires Augusto (HI-001)</title>
   <meta name="description" content="Original Motion Picture Soundtrack by André Aires Augusto for Gábor Máriai's animated short film Hermit Island. Complete album edition, mastered audio, minimalist sleeve design, and physical CD mockups." />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=5" />
-  <link rel="icon" type="image/png" href="/apple-touch-icon.png?v=5" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=6" />
+  <link rel="icon" type="image/png" href="/apple-touch-icon.png?v=6" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=IBM+Plex+Mono:wght@400;500&family=Pirata+One&display=swap" rel="stylesheet" />
@@ -26,10 +26,10 @@
     body {
       background: var(--paper);
       color: var(--ink);
-      font-family: "Avenir Next", Avenir, system-ui, sans-serif;
-      font-size: 13px;
+      font-family: "Avenir Next", Avenir, "DM Sans", system-ui, sans-serif;
+      font-size: 14px;
       font-weight: 400;
-      line-height: 16px;
+      line-height: 1.62;
       -webkit-font-smoothing: antialiased;
     }
     .wrap { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
@@ -223,13 +223,68 @@
     }
     .lightbox.open { display: flex; }
     .lightbox img { max-width: 94vw; max-height: 90vh; object-fit: contain; box-shadow: 0 24px 80px rgba(0,0,0,0.6); }
-
-    /* v5 General Typography (except titles/headings) */
-    body, p, li, .hero-lead, .doc-box p, .doc-box li, .track-title, .card-title, .card-sub, .card-meta, footer {
-      font-family: "Avenir Next", Avenir, system-ui, sans-serif;
-      font-size: 13px;
+    /* Balanced editorial typography coherent across website & CD/Vinyl design */
+    body {
+      font-family: "Avenir Next", Avenir, "DM Sans", system-ui, sans-serif;
+      font-size: 14px;
       font-weight: 400;
-      line-height: 16px;
+      line-height: 1.62;
+    }
+    .hero-lead {
+      font-family: "Avenir Next", Avenir, "DM Sans", system-ui, sans-serif;
+      font-size: 15.5px;
+      font-weight: 400;
+      line-height: 1.62;
+      color: #2B363A;
+    }
+    .doc-box p, .doc-box li {
+      font-family: "Avenir Next", Avenir, "DM Sans", system-ui, sans-serif;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 1.65;
+    }
+    .track-title {
+      font-family: "Avenir Next", Avenir, "DM Sans", system-ui, sans-serif;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 1.4;
+    }
+    .card-title {
+      font-family: "Avenir Next", Avenir, "DM Sans", system-ui, sans-serif;
+      font-size: 13.5px;
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .card-sub, .card-meta {
+      font-family: "Avenir Next", Avenir, "DM Sans", system-ui, sans-serif;
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 1.45;
+    }
+    footer {
+      font-family: "Avenir Next", Avenir, "DM Sans", system-ui, sans-serif;
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 1.5;
+    }
+    /* Larger showcase layout for Physical Vinyl Mockups (12" LP Edition) */
+    .vinyl-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+    }
+    .vinyl-grid .card.vinyl-hero {
+      grid-column: 1 / -1;
+    }
+    .vinyl-grid .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      aspect-ratio: auto;
+      object-fit: cover;
+    }
+    @media (max-width: 820px) {
+      .vinyl-grid { grid-template-columns: 1fr; gap: 20px; }
     }
   </style>
 </head>
@@ -242,6 +297,7 @@
       <nav>
         <a href="#audio">Audio</a>
         <a href="#mockups">CD Mockups</a>
+        <a href="#vinyl">Vinyl</a>
         <a href="#artwork">Sleeve Art</a>
         <a href="#notes">Liner Notes</a>
         <a href="#download">Download</a>
@@ -260,17 +316,17 @@
           </p>
           <div class="meta-pills">
             <span>10 TRACKS · 13:19</span>
-            <span>24-BIT / 44.1 KHZ MASTER</span>
+            <span>ALBUM MASTER EDITION</span>
             <span>NEW SIMPLICITY EDITION</span>
             <span>100% ORIGINAL STILLS</span>
           </div>
           <div class="cta-row" id="download">
-            <a class="btn btn-primary" href="/download/Hermit_Island_Album.zip?v=5">DOWNLOAD FULL ALBUM (.ZIP · 455 MB)</a>
-            <a class="btn btn-secondary" href="/download/Hermit_Island_Light.zip?v=5">MP3 + Artwork Pack (.zip)</a>
+            <a class="btn btn-primary" href="/download/Hermit_Island_Album.zip?v=6">DOWNLOAD FULL ALBUM (.ZIP · 456 MB)</a>
+            <a class="btn btn-secondary" href="/download/Hermit_Island_Light.zip?v=6">MP3 + Artwork Pack (.zip)</a>
           </div>
         </div>
-        <div class="hero-visual" onclick="openLightbox('/album/05_Physical_CD_Mockups/Mockup_01_CD_In_Context_Closed.jpg?v=5')">
-          <img src="/album/05_Physical_CD_Mockups/Mockup_01_CD_In_Context_Closed.jpg?v=5" alt="Hermit Island Physical CD Digipak on Moog Matriarch Studio Keyboard" />
+        <div class="hero-visual" onclick="openLightbox('/album/05_Physical_CD_Mockups/Mockup_01_CD_In_Context_Closed.jpg?v=6')">
+          <img src="/album/05_Physical_CD_Mockups/Mockup_01_CD_In_Context_Closed.jpg?v=6" alt="Hermit Island Physical CD Digipak on Moog Matriarch Studio Keyboard" />
         </div>
       </div>
     </section>
@@ -298,7 +354,7 @@
           <div class="p-sub" id="nowMeta">MASTERED · -14.7 LUFS · -1.0 dBTP · 0:00 / 1:13</div>
           <input type="range" class="p-seek" id="seekBar" min="0" max="100" value="0" step="0.1" />
         </div>
-        <div class="p-sub" id="modeBadge">24-BIT ALBUM MASTER</div>
+        <div class="p-sub" id="modeBadge">ALBUM MASTER</div>
       </div>
 
       <div id="trackList"></div>
@@ -314,24 +370,67 @@
       </div>
       <div class="grid-3">
         <div class="card wide">
-          <img src="/album/05_Physical_CD_Mockups/Mockup_01_CD_In_Context_Closed.jpg?v=5" alt="Closed CD Digipak in Studio Context" onclick="openLightbox(this.src)" />
+          <img src="/album/05_Physical_CD_Mockups/Mockup_01_CD_In_Context_Closed.jpg?v=6" alt="Closed CD Digipak in Studio Context" onclick="openLightbox(this.src)" />
           <div class="card-body">
             <div><div class="card-title">01 · Closed Digipak in Studio Context</div><div class="card-meta">Front Cover · Matte Uncoated Stock</div></div>
-            <a class="card-dl" href="/album/05_Physical_CD_Mockups/Mockup_01_CD_In_Context_Closed.jpg?dl=1&v=5">Save</a>
+            <a class="card-dl" href="/album/05_Physical_CD_Mockups/Mockup_01_CD_In_Context_Closed.jpg?dl=1&v=6">Save</a>
           </div>
         </div>
         <div class="card wide">
-          <img src="/album/05_Physical_CD_Mockups/Mockup_02_CD_In_Context_Sleeve_And_Disc.jpg?v=5" alt="CD Digipak & Printed Teal Disc in Studio Context" onclick="openLightbox(this.src)" />
+          <img src="/album/05_Physical_CD_Mockups/Mockup_02_CD_In_Context_Sleeve_And_Disc.jpg?v=6" alt="CD Digipak & Printed Teal Disc in Studio Context" onclick="openLightbox(this.src)" />
           <div class="card-body">
             <div><div class="card-title">02 · Digipak &amp; Printed Teal CD Disc</div><div class="card-meta">140×125 mm Sleeve · 120 mm Silkscreen Disc</div></div>
-            <a class="card-dl" href="/album/05_Physical_CD_Mockups/Mockup_02_CD_In_Context_Sleeve_And_Disc.jpg?dl=1&v=5">Save</a>
+            <a class="card-dl" href="/album/05_Physical_CD_Mockups/Mockup_02_CD_In_Context_Sleeve_And_Disc.jpg?dl=1&v=6">Save</a>
           </div>
         </div>
         <div class="card wide">
-          <img src="/album/05_Physical_CD_Mockups/Mockup_03_CD_In_Context_Detail.jpg?v=5" alt="Open Booklet & Printed Teal CD Disc in Studio Context" onclick="openLightbox(this.src)" />
+          <img src="/album/05_Physical_CD_Mockups/Mockup_03_CD_In_Context_Detail.jpg?v=6" alt="Open Booklet & Printed Teal CD Disc in Studio Context" onclick="openLightbox(this.src)" />
           <div class="card-body">
             <div><div class="card-title">03 · Open Booklet &amp; Teal CD Disc</div><div class="card-meta">240×120 mm Liner Notes Spread · 120 mm Disc</div></div>
-            <a class="card-dl" href="/album/05_Physical_CD_Mockups/Mockup_03_CD_In_Context_Detail.jpg?dl=1&v=5">Save</a>
+            <a class="card-dl" href="/album/05_Physical_CD_Mockups/Mockup_03_CD_In_Context_Detail.jpg?dl=1&v=6">Save</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="vinyl">
+      <div class="sec-head">
+        <div>
+          <div class="sec-sub">12" LP Collector Edition · 180g Black Vinyl &amp; Matte Gatefold Sleeve</div>
+          <h2>Physical Vinyl Mockups</h2>
+        </div>
+        <div class="sec-sub">CLICK ANY IMAGE TO INSPECT FULL-SCREEN</div>
+      </div>
+      <div class="vinyl-grid">
+        <div class="card vinyl-hero">
+          <img src="/album/06_Physical_Vinyl_Mockups/Mockup_Vinyl_01_LP_Sleeve_And_Disc.jpg?v=6" alt="12-inch Vinyl LP Outer Sleeve and 180g Disc with Green Sky Center Label" onclick="openLightbox(this.src)" />
+          <div class="card-body">
+            <div>
+              <div class="card-title">01 · 12" LP Outer Sleeve &amp; 180g Vinyl Disc</div>
+              <div class="card-sub">315×315 mm Matte Jacket · 300 mm 33⅓ RPM Disc · Green Sky Center Label</div>
+            </div>
+            <a class="card-dl" href="/album/06_Physical_Vinyl_Mockups/Mockup_Vinyl_01_LP_Sleeve_And_Disc.jpg?dl=1&v=6">Save</a>
+          </div>
+        </div>
+        <div class="card">
+          <img src="/album/06_Physical_Vinyl_Mockups/Mockup_Vinyl_02_LP_Back_And_Disc.jpg?v=6" alt="12-inch Vinyl LP Back Cover with 10 Tracks and 180g Vinyl Disc" onclick="openLightbox(this.src)" />
+          <div class="card-body">
+            <div>
+              <div class="card-title">02 · 12" LP Back Cover &amp; Vinyl Disc</div>
+              <div class="card-sub">10 Tracks · 13:19 Total Runtime · Complete Credits</div>
+            </div>
+            <a class="card-dl" href="/album/06_Physical_Vinyl_Mockups/Mockup_Vinyl_02_LP_Back_And_Disc.jpg?dl=1&v=6">Save</a>
+          </div>
+        </div>
+        <div class="card">
+          <img src="/album/06_Physical_Vinyl_Mockups/Mockup_Vinyl_03_LP_Insert_And_Label.jpg?v=6" alt="12-inch Vinyl LP Liner Notes Insert and Center Label Detail" onclick="openLightbox(this.src)" />
+          <div class="card-body">
+            <div>
+              <div class="card-title">03 · Liner Notes Insert &amp; Center Label Detail</div>
+              <div class="card-sub">Film Synopsis Spread · 100 mm Green Sky Center Label</div>
+            </div>
+            <a class="card-dl" href="/album/06_Physical_Vinyl_Mockups/Mockup_Vinyl_03_LP_Insert_And_Label.jpg?dl=1&v=6">Save</a>
           </div>
         </div>
       </div>
@@ -346,47 +445,47 @@
       </div>
       <div class="grid-3">
         <div class="card sq">
-          <img src="/album/04_Album_Artwork/01_Front_Cover_3000x3000.png?v=5" alt="Front Cover 3000x3000" onclick="openLightbox(this.src)" />
+          <img src="/album/04_Album_Artwork/01_Front_Cover_3000x3000.png?v=6" alt="Front Cover 3000x3000" onclick="openLightbox(this.src)" />
           <div class="card-body">
             <div><div class="card-title">Front Cover</div><div class="card-meta">3000 × 3000 px · Print &amp; Streaming</div></div>
-            <a class="card-dl" href="/album/04_Album_Artwork/01_Front_Cover_3000x3000.png?dl=1&v=5">PNG</a>
+            <a class="card-dl" href="/album/04_Album_Artwork/01_Front_Cover_3000x3000.png?dl=1&v=6">PNG</a>
           </div>
         </div>
         <div class="card sq">
-          <img src="/album/04_Album_Artwork/02_Back_Cover_3000x3000.png?v=5" alt="Back Cover 3000x3000" onclick="openLightbox(this.src)" />
+          <img src="/album/04_Album_Artwork/02_Back_Cover_3000x3000.png?v=6" alt="Back Cover 3000x3000" onclick="openLightbox(this.src)" />
           <div class="card-body">
             <div><div class="card-title">Back Cover</div><div class="card-meta">3000 × 3000 px · Tracklist &amp; Credits</div></div>
-            <a class="card-dl" href="/album/04_Album_Artwork/02_Back_Cover_3000x3000.png?dl=1&v=5">PNG</a>
+            <a class="card-dl" href="/album/04_Album_Artwork/02_Back_Cover_3000x3000.png?dl=1&v=6">PNG</a>
           </div>
         </div>
         <div class="card sq">
-          <img src="/album/04_Album_Artwork/03_CD_Disc_Label_2400x2400.png?v=5" alt="CD Disc Label 2400x2400" onclick="openLightbox(this.src)" />
+          <img src="/album/04_Album_Artwork/03_CD_Disc_Label_2400x2400.png?v=6" alt="CD Disc Label 2400x2400" onclick="openLightbox(this.src)" />
           <div class="card-body">
             <div><div class="card-title">CD Disc Label</div><div class="card-meta">2400 × 2400 px · Matte Teal Print</div></div>
-            <a class="card-dl" href="/album/04_Album_Artwork/03_CD_Disc_Label_2400x2400.png?dl=1&v=5">PNG</a>
+            <a class="card-dl" href="/album/04_Album_Artwork/03_CD_Disc_Label_2400x2400.png?dl=1&v=6">PNG</a>
           </div>
         </div>
       </div>
       <div class="grid-3" style="margin-top:22px;">
         <div class="card wide">
-          <img src="/album/04_Album_Artwork/04_Booklet_Spread_01_Synopsis.png?v=5" alt="Booklet Spread 01 Synopsis" onclick="openLightbox(this.src)" />
+          <img src="/album/04_Album_Artwork/04_Booklet_Spread_01_Synopsis.png?v=6" alt="Booklet Spread 01 Synopsis" onclick="openLightbox(this.src)" />
           <div class="card-body">
             <div><div class="card-title">Booklet Spread 01 · Synopsis</div><div class="card-meta">3600 × 1800 px · Still + Liner Notes</div></div>
-            <a class="card-dl" href="/album/04_Album_Artwork/04_Booklet_Spread_01_Synopsis.png?dl=1&v=5">PNG</a>
+            <a class="card-dl" href="/album/04_Album_Artwork/04_Booklet_Spread_01_Synopsis.png?dl=1&v=6">PNG</a>
           </div>
         </div>
         <div class="card wide">
-          <img src="/album/04_Album_Artwork/05_Booklet_Spread_02_Credits.png?v=5" alt="Booklet Spread 02 Credits" onclick="openLightbox(this.src)" />
+          <img src="/album/04_Album_Artwork/05_Booklet_Spread_02_Credits.png?v=6" alt="Booklet Spread 02 Credits" onclick="openLightbox(this.src)" />
           <div class="card-body">
             <div><div class="card-title">Booklet Spread 02 · Credits</div><div class="card-meta">3600 × 1800 px · Full Film &amp; Music Credits</div></div>
-            <a class="card-dl" href="/album/04_Album_Artwork/05_Booklet_Spread_02_Credits.png?dl=1&v=5">PNG</a>
+            <a class="card-dl" href="/album/04_Album_Artwork/05_Booklet_Spread_02_Credits.png?dl=1&v=6">PNG</a>
           </div>
         </div>
         <div class="card wide">
-          <img src="/album/04_Album_Artwork/06_CD_JewelCase_Inlay_Spine.png?v=5" alt="Jewel Case Tray Inlay & Spines" onclick="openLightbox(this.src)" />
+          <img src="/album/04_Album_Artwork/06_CD_JewelCase_Inlay_Spine.png?v=6" alt="Jewel Case Tray Inlay & Spines" onclick="openLightbox(this.src)" />
           <div class="card-body">
             <div><div class="card-title">Jewel Case Inlay &amp; Spines</div><div class="card-meta">3560 × 2800 px · Back Tray + Left/Right</div></div>
-            <a class="card-dl" href="/album/04_Album_Artwork/06_CD_JewelCase_Inlay_Spine.png?dl=1&v=5">PNG</a>
+            <a class="card-dl" href="/album/04_Album_Artwork/06_CD_JewelCase_Inlay_Spine.png?dl=1&v=6">PNG</a>
           </div>
         </div>
       </div>
@@ -400,8 +499,8 @@
         </div>
         <div class="cta-row">
           <a class="btn btn-secondary" href="/album/00_Album_Proposal_and_Texts/01_Album_Structure_Proposal.md?dl=1">Proposal .md</a>
-          <a class="btn btn-secondary" href="/album/00_Album_Proposal_and_Texts/04_Digital_Release_Metadata.md?dl=1&v=5">Streaming Metadata .md</a>
-          <a class="btn btn-secondary" href="/album/03_Audio_Mastered/Hermit_Island_Mastering_Technical_Report.pdf?dl=1&v=5">Mastering Technical Report .pdf</a>
+          <a class="btn btn-secondary" href="/album/00_Album_Proposal_and_Texts/04_Digital_Release_Metadata.md?dl=1&v=6">Streaming Metadata .md</a>
+          <a class="btn btn-secondary" href="/album/03_Audio_Mastered/Hermit_Island_Mastering_Technical_Report.pdf?dl=1&v=6">Mastering Technical Report .pdf</a>
         </div>
       </div>
 
@@ -511,7 +610,7 @@
       document.getElementById("nowTitle").textContent = `${t.num} · ${t.title}`;
       const lbl = mode === "mastered" ? `MASTERED · ${t.post} LUFS · ${t.tp} dBTP` : `ORIGINAL CUT · ${t.pre} LUFS`;
       document.getElementById("nowMeta").textContent = `${lbl} · ${fmtTime(audio.currentTime)} / ${t.dur}`;
-      document.getElementById("modeBadge").textContent = mode === "mastered" ? "24-BIT ALBUM MASTER" : "RAW UNMASTERED CUT";
+      document.getElementById("modeBadge").textContent = mode === "mastered" ? "ALBUM MASTER" : "ORIGINAL STUDIO CUT";
       playPauseBtn.textContent = audio.paused ? "▶" : "❚❚";
     }
 

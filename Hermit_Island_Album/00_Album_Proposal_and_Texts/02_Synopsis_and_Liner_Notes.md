@@ -12,6 +12,6 @@ Rather than overwhelming the screen, the score breathes with the island's shifti
 
 ## Edition & Mastering Notes
 
-This album edition was sequenced directly from the original 32-bit float / 44.1 kHz studio score master (`Hermit Island.wav`). Each of the nine cues was surgically separated at its natural acoustic boundary and mastered via a transparent 2-pass EBU R128 chain targeting **-14.0 to -16.0 LUFS** with a **-1.0 dBTP** true-peak ceiling, bringing the full 19.4 LU loudness variance of the raw film cues into cohesive album balance while preserving the delicate dynamic range of the quieter cues.
+This album edition was sequenced directly from the original studio score master (`Hermit Island.wav`). Each of the ten cues was surgically separated at its natural acoustic boundary and mastered via a transparent 2-pass EBU R128 chain targeting **-14.0 to -16.0 LUFS** with a **-1.0 dBTP** true-peak ceiling, bringing the full 19.4 LU loudness variance of the raw film cues into cohesive album balance while preserving the delicate dynamic range of the quieter cues.
 
 All artwork in this edition is assembled exclusively from original production stills of *Hermit Island*.

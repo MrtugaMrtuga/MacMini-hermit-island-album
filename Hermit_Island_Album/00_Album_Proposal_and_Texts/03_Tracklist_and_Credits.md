@@ -22,7 +22,7 @@
 
 - **Music Composed by:** André Aires Augusto (Tracks 01–08, 10); Thegoldenaura (Track 09, *It's a Bit Broken*)
 - **Music Performed by:** André Aires Augusto, Ana Farinha, Thegoldenaura
-- **Album Mastering:** 24-bit / 44.1 kHz Stereo Album Master (EBU R128 Cohesive Film-Score Chain)
+- **Album Mastering:** Stereo Album Master (EBU R128 Cohesive Film-Score Chain)
 
 ## Original Short Film Credits
 
